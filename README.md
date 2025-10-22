@@ -16,7 +16,7 @@ Comparo dos estados:
 
 ## Vista previa
 <!-- GIF si existe -->
-<p><img src="assets/psi.gif" width="900" alt="preview gif"></p>
+<p><img src="assets/psi_demo.gif" width="900" alt="preview gif"></p>
 
 <!-- Video embebido (fallback si no hay gif) -->
 <video src="assets/psi.mp4" controls loop muted width="900"></video>
